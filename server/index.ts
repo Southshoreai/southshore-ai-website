@@ -1,5 +1,6 @@
 import express from "express";
 import { createServer } from "http";
+import { readFile } from "node:fs/promises";
 import path from "path";
 import { fileURLToPath } from "url";
 
@@ -24,10 +25,19 @@ const contentSecurityPolicy = [
   "upgrade-insecure-requests",
 ].join("; ");
 
+const routeMetadataUrls = new Map([
+  ["/services", "https://www.southshore.ai/services"],
+  ["/togetha", "https://www.southshore.ai/togetha"],
+  ["/work", "https://www.southshore.ai/work"],
+  ["/safety-and-trust", "https://www.southshore.ai/safety-and-trust"],
+]);
+
 async function startServer() {
   const app = express();
   const server = createServer(app);
   const staticPath = path.resolve(__dirname, "public");
+  const indexHtmlPath = path.join(staticPath, "index.html");
+  const indexHtml = await readFile(indexHtmlPath, "utf8");
 
   app.disable("x-powered-by");
   app.use((_req, res, next) => {
@@ -54,8 +64,19 @@ async function startServer() {
     res.sendFile(path.join(staticPath, "resources", "muse", "index.html"));
   });
 
-  app.get("*", (_req, res) => {
-    res.sendFile(path.join(staticPath, "index.html"));
+  app.get("*", (req, res) => {
+    const requestedPath = req.path.endsWith("/") ? req.path.slice(0, -1) : req.path;
+    const metadataUrl = routeMetadataUrls.get(requestedPath);
+
+    if (metadataUrl) {
+      const html = indexHtml
+        .replace('<link rel="canonical" href="https://www.southshore.ai/" />', `<link rel="canonical" href="${metadataUrl}" />`)
+        .replace('<meta property="og:url" content="https://www.southshore.ai/" />', `<meta property="og:url" content="${metadataUrl}" />`);
+      res.type("html").send(html);
+      return;
+    }
+
+    res.sendFile(indexHtmlPath);
   });
 
   const port = process.env.PORT || 3000;
