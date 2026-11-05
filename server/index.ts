@@ -31,6 +31,11 @@ const routeMetadataUrls = new Map([
   ["/work", "https://www.southshore.ai/work"],
   ["/safety-and-trust", "https://www.southshore.ai/safety-and-trust"],
 ]);
+const routePreviewImages = new Map([
+  ["/services", "https://www.southshore.ai/linkedin-featured-covers/01-south-shore-ai-services.png"],
+  ["/togetha", "https://www.southshore.ai/linkedin-featured-covers/02-togetha-overview.png"],
+  ["/safety-and-trust", "https://www.southshore.ai/linkedin-featured-covers/03-togetha-safety-privacy.png"],
+]);
 
 async function startServer() {
   const app = express();
@@ -67,11 +72,15 @@ async function startServer() {
   app.get("*", (req, res) => {
     const requestedPath = req.path.endsWith("/") ? req.path.slice(0, -1) : req.path;
     const metadataUrl = routeMetadataUrls.get(requestedPath);
+    const previewImageUrl = routePreviewImages.get(requestedPath);
 
     if (metadataUrl) {
-      const html = indexHtml
+      let html = indexHtml
         .replace('<link rel="canonical" href="https://www.southshore.ai/" />', `<link rel="canonical" href="${metadataUrl}" />`)
         .replace('<meta property="og:url" content="https://www.southshore.ai/" />', `<meta property="og:url" content="${metadataUrl}" />`);
+      if (previewImageUrl) {
+        html = html.replace("</head>", `    <meta property="og:image" content="${previewImageUrl}" />\n  </head>`);
+      }
       res.type("html").send(html);
       return;
     }
