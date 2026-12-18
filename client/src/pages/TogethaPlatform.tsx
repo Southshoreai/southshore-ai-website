@@ -40,6 +40,7 @@ export const TogethaPlatform: React.FC = () => (
               <div className="absolute bottom-[5%] left-[5%] z-20 max-w-[245px] border border-white/20 bg-[#231936]/90 p-4 shadow-2xl backdrop-blur-md sm:p-5">
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-[#cab3ff]">Current project status</p>
                 <p className="mt-2 text-sm font-bold leading-relaxed text-white">A working version of the Togetha app exists and is being prepared for a supervised test with volunteers.</p>
+                <p className="mt-3 text-sm leading-relaxed text-slate-200">Togetha is an independently developed initiative of South Shore AI. No selection, endorsement, procurement decision or commitment to adopt the platform by any outside organization is implied.</p>
                 <p className="mt-2 text-xs leading-relaxed text-[#ded4ed]">These screens show sample accounts and demo data.</p>
               </div>
             </div>
