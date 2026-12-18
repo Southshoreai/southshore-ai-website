@@ -14,7 +14,7 @@ export const Coaches: React.FC = () => {
           The Dating Coach: Where In-Person Meets Online.
         </h1>
         <p className="text-lg text-slate-300 font-serif leading-relaxed">
-          The Togetha app does not replace human coaches. The entire venture is engineered around trained, paid dating coaches who guide relationship skills workshops, attend supported matching events, and help members build authentic confidence.
+          Togetha is designed to complement in-person coaching. A coach could help someone start a conversation, plan a first date or decide how to stay in touch.
         </p>
       </div>
 
@@ -23,9 +23,9 @@ export const Coaches: React.FC = () => {
           <div className="w-10 h-10 rounded-xl bg-togetha-purple/20 text-togetha-purpleLight flex items-center justify-center">
             <BookOpen className="w-5 h-5" />
           </div>
-          <h3 className="text-xl font-bold text-white">70-Page Coach Manual</h3>
+          <h3 className="text-xl font-bold text-white">Coaching Topics</h3>
           <p className="text-sm text-slate-300 leading-relaxed font-serif">
-            Co-developed with autistic adults to establish respectful, non-patronizing guidance across flirting, conversational pacing, sensory needs, and dating etiquette.
+            Coaches could help people discuss boundaries, sensory needs and how quickly they want a relationship to develop.
           </p>
         </div>
 
@@ -35,7 +35,7 @@ export const Coaches: React.FC = () => {
           </div>
           <h3 className="text-xl font-bold text-white">Supported Matching Events</h3>
           <p className="text-sm text-slate-300 leading-relaxed font-serif">
-            Calm in-person gatherings in public venues such as libraries and cafes. Coaches attend to help start conversations and ensure everyone feels comfortable.
+            At a community gathering, a coach could help two people introduce themselves if they want support.
           </p>
         </div>
 
@@ -43,28 +43,17 @@ export const Coaches: React.FC = () => {
           <div className="w-10 h-10 rounded-xl bg-togetha-green/20 text-togetha-greenLight flex items-center justify-center">
             <Award className="w-5 h-5" />
           </div>
-          <h3 className="text-xl font-bold text-white">Proven Pilot Results</h3>
+          <h3 className="text-xl font-bold text-white">What Inspired Togetha</h3>
           <p className="text-sm text-slate-300 leading-relaxed font-serif">
-            Across 3 pilot events: 90% of attendees made a friendship match, 4 couples began dating, and anxiety dropped from 22% on arrival to 0% at departure.
+            Earlier in-person dating events highlighted a need for people to stay in touch. Those events were separate from Togetha. South Shore AI is preparing its own supervised volunteer test.
           </p>
-        </div>
-      </div>
-
-      {/* Participant Voice Quote */}
-      <div className="glass-panel p-8 sm:p-12 rounded-3xl border border-white/10 space-y-4">
-        <span className="text-xs font-mono uppercase text-togetha-purpleLight">Participant Voice · Pilot Cohort</span>
-        <blockquote className="text-xl sm:text-2xl text-slate-100 font-serif italic leading-relaxed">
-          "I loved how Demi came on the 1st date and helped initiate the first date and helped with what to say, and it was nice meeting new people…"
-        </blockquote>
-        <div className="text-xs text-slate-400 font-mono">
-          — Natalie, Participant in Pilot 2 (supported by WORK Inc and Hopeful Hearts)
         </div>
       </div>
 
       <div className="p-8 rounded-2xl bg-brand-card border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="space-y-1">
           <h3 className="text-xl font-bold text-white">Interested in Becoming a Coach Partner?</h3>
-          <p className="text-sm text-slate-300">Connect with Scott Pralinsky and the Hopeful Hearts team.</p>
+          <p className="text-sm text-slate-300">Contact Scott Pralinsky at South Shore AI to discuss coaching.</p>
         </div>
         <Link
           href="/connect"
