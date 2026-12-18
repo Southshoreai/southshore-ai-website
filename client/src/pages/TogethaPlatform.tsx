@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'wouter';
-import { ArrowRight, Calendar, Heart, ShieldCheck, Users } from 'lucide-react';
-import { CALENDLY_LINK } from '@/data/siteData';
+import { ArrowRight, Heart, ShieldCheck, Users } from 'lucide-react';
+import { TogethaPromo, TOGETHA_INTEREST_LIST_URL } from '@/components/TogethaPromo';
 import { ScreenshotShowcase } from '@/components/ScreenshotShowcase';
 
 const detailLinks = [
@@ -12,6 +12,7 @@ const detailLinks = [
 
 export const TogethaPlatform: React.FC = () => (
   <div className="ssai-page overflow-hidden">
+    <TogethaPromo />
     <section className="bg-[#f2edfb] px-5 py-7 sm:px-8 sm:py-9 lg:px-10 lg:py-12">
       <div className="ssai-container relative overflow-hidden bg-[#181227] text-white shadow-[0_30px_64px_rgba(50,31,82,0.22)]">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_18%,rgba(165,138,226,0.5),transparent_26%),radial-gradient(circle_at_8%_92%,rgba(53,127,95,0.46),transparent_35%),linear-gradient(125deg,#161026_2%,#2b1a50_60%,#161026_100%)]" aria-hidden="true" />
@@ -19,11 +20,12 @@ export const TogethaPlatform: React.FC = () => (
           <div className="flex flex-col justify-center p-7 sm:p-12 lg:p-16">
             <p className="inline-flex w-fit bg-white/10 px-3 py-1 text-xs font-extrabold uppercase tracking-[0.13em] text-[#dfd1ff]">A South Shore AI featured project</p>
             <h1 className="mt-6 text-5xl font-extrabold leading-[0.94] tracking-[-0.055em] text-white sm:text-6xl">Meet Togetha.<br /><span className="text-[#d7c0ff]">Built for real connection.</span></h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#e0d8ef] sm:text-xl">Togetha is a platform for friendship and dating for autistic adults and adults with intellectual and developmental disabilities. Members choose the support they want, with accessibility and safety tools built into the experience.</p>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#e0d8ef] sm:text-xl">Togetha is a place to meet people, for dating and friendship. It is for autistic adults and adults with intellectual and developmental disabilities. Members choose the support they want. Clear screens and safety tools help them along the way.</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href={CALENDLY_LINK} target="_blank" rel="noopener noreferrer" className="togetha-button">Book a Togetha walkthrough <Calendar className="h-4 w-4" /></a>
+              <a href={TOGETHA_INTEREST_LIST_URL} target="_blank" rel="noopener noreferrer" aria-describedby="togetha-overview-list-note" className="togetha-button focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Add your name to the list <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" /></a>
               <a href="#screens" className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 bg-white/5 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/12">Browse the product screens</a>
             </div>
+            <p id="togetha-overview-list-note" className="mt-3 text-sm leading-relaxed text-[#ded4ed]">We’ll email you when Togetha is ready. The list opens in a new tab.</p>
           </div>
 
           <div className="relative flex min-h-[390px] items-center justify-center overflow-hidden px-6 py-12 sm:px-12 lg:min-h-full">
@@ -37,8 +39,8 @@ export const TogethaPlatform: React.FC = () => (
               </div>
               <div className="absolute bottom-[5%] left-[5%] z-20 max-w-[245px] border border-white/20 bg-[#231936]/90 p-4 shadow-2xl backdrop-blur-md sm:p-5">
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-[#cab3ff]">Current project status</p>
-                <p className="mt-2 text-sm font-bold leading-relaxed text-white">Working version preparing for supervised volunteer testing in Massachusetts.</p>
-                <p className="mt-2 text-xs leading-relaxed text-[#ded4ed]">Not open for public account creation. Screens use simulated accounts and demo data.</p>
+                <p className="mt-2 text-sm font-bold leading-relaxed text-white">A working version of the Togetha app exists and is being prepared for a supervised test with volunteers.</p>
+                <p className="mt-2 text-xs leading-relaxed text-[#ded4ed]">These screens show sample accounts and demo data.</p>
               </div>
             </div>
           </div>
