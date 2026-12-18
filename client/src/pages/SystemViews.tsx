@@ -27,9 +27,9 @@ export const SystemViews: React.FC = () => {
     },
     {
       id: "moderation",
-      title: "4. Hopeful Hearts & SSAI Safety Perspective",
+      title: "4. Safety and Moderation",
       subtitle: "Trained Moderation with Scoped Evidence",
-      description: "Moderators review flagged items with exact evidence snapshots and immutable audit trails, protecting member safety across Massachusetts.",
+      description: "This example shows how a moderator could review a flagged message and record a decision.",
       screenIds: ["09-money-held", "10-help", "20-moderator-queue"]
     }
   ];
