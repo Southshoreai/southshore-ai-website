@@ -1,19 +1,18 @@
 import React from 'react';
 import { Link } from 'wouter';
 import { CALENDLY_LINK } from '@/data/siteData';
-import { ProofRibbon } from '@/components/ProofRibbon';
 import { Briefcase, Heart, Award, Shield, CheckCircle2, Calendar, FileText, ArrowRight } from 'lucide-react';
 
 export const FoundingPartners: React.FC = () => {
   const fundingPillars = [
     {
       title: "The Supervised Volunteer Test",
-      description: "Support the evaluation cohort of 35 adults who volunteered to test the working build under close clinical and coach supervision.",
+      description: "Help South Shore AI prepare a supervised test with volunteers and gather their feedback.",
       icon: <UsersIcon className="w-5 h-5 text-brand-tealLight" />
     },
     {
       title: "Dating Coach Training",
-      description: "Expand training of paid dating coaches using the 70-page co-developed manual created with the Shriver Center.",
+      description: "Help develop training for coaches who could support members during a future pilot.",
       icon: <Heart className="w-5 h-5 text-togetha-purpleLight" />
     },
     {
@@ -43,37 +42,37 @@ export const FoundingPartners: React.FC = () => {
           Help Open the Door: Founding Partner Opportunities
         </h1>
         <p className="text-lg text-slate-300 font-serif leading-relaxed">
-          42% of Massachusetts adults with I/DD report feeling lonely, yet 95% desire connection. Togetha is not an endless grant sink—it is a sustainable enterprise framework that unites nonprofit governance with commercially scalable technology.
+          South Shore AI is seeking support for a proposed local pilot of Togetha. Explore what funding could make possible.
         </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center glass-panel p-8 sm:p-12 rounded-3xl border border-white/10">
         <div className="space-y-4">
-          <span className="text-xs font-mono text-brand-tealLight uppercase">Dual-Entity Strength</span>
-          <h2 className="text-2xl sm:text-3xl font-bold text-white">Why This Model Sustains</h2>
+          <span className="text-xs font-mono text-brand-tealLight uppercase">Project status</span>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">An independent project</h2>
           <p className="text-sm sm:text-base text-slate-300 font-serif leading-relaxed">
-            South Shore AI builds, owns, and operates the platform under contract, retaining commercial IP to scale across states. Hopeful Hearts Initiative holds mission authority, scholarship administration, and the public face.
+            Togetha is an independently developed initiative of South Shore AI. No selection, endorsement, procurement decision or commitment to adopt the platform by any outside organization is implied.
           </p>
           <ul className="space-y-2 text-sm text-slate-300">
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-brand-teal" />
-              <span>Multi-tenant provider agency licensing: ~$250/mo + seat fees</span>
+              <span>Explore how agencies could support members</span>
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-brand-teal" />
-              <span>Qualifies under 101 CMR 415.02 day program service reimbursement</span>
+              <span>Test accessibility with volunteers</span>
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-brand-teal" />
-              <span>Permanent asset: philanthropic capital activates long-term sustainability</span>
+              <span>Plan for ongoing coaching and moderation</span>
             </li>
           </ul>
         </div>
 
         <div className="p-6 rounded-2xl bg-brand-navy border border-white/10 space-y-4">
-          <h3 className="text-lg font-bold text-white">Founding Partner Recognition</h3>
+          <h3 className="text-lg font-bold text-white">Discuss the proposed pilot</h3>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-serif">
-            Early supporters are recognized as Togetha Founding Partners, permanently acknowledged in launch materials, academic pilot evaluations, and state presentations.
+            Talk with Scott Pralinsky about funding needs, project goals and how you might contribute.
           </p>
           <div className="pt-2">
             <a
@@ -118,7 +117,7 @@ export const FoundingPartners: React.FC = () => {
         </div>
       </div>
 
-      <ProofRibbon />
+
     </div>
   );
 };
