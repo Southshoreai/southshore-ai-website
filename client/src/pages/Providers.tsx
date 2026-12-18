@@ -8,13 +8,13 @@ export const Providers: React.FC = () => {
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
       <div className="max-w-4xl space-y-4">
         <span className="text-xs font-mono uppercase tracking-wider text-brand-tealLight font-bold">
-          Provider Agencies & DDS Partnership
+          For Provider Agencies
         </span>
         <h1 className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
-          A Safe, Sanctioned Channel for Relationship Building.
+          Supporting people as they build relationships.
         </h1>
         <p className="text-lg text-slate-300 font-serif leading-relaxed">
-          Your individuals want connection. Without a supported channel, they turn to mainstream apps where 49% encounter scams, bots, or hide their disability. Togetha gives DDS-funded agencies an enterprise-grade tenant space with zero surveillance liability.
+          Togetha is designed to help adults meet people and choose the support they want. Agencies can explore how the proposed tools would fit their programs.
         </p>
       </div>
 
@@ -43,9 +43,9 @@ export const Providers: React.FC = () => {
           <div className="w-10 h-10 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center">
             <FileText className="w-5 h-5" />
           </div>
-          <h3 className="text-lg font-bold text-white">101 CMR 415.02 Alignment</h3>
+          <h3 className="text-lg font-bold text-white">Community participation</h3>
           <p className="text-sm text-slate-300">
-            Massachusetts CBDS regulations explicitly define relationship-building and community involvement as core billable support skills.
+            Members can explore shared interests and plan ways to connect in their community.
           </p>
         </div>
       </div>
@@ -59,7 +59,7 @@ export const Providers: React.FC = () => {
               What Agencies See (And What They Don't)
             </h3>
             <p className="text-sm text-slate-300 leading-relaxed font-serif">
-              Agency staff manage rosters, host agency-only groups, and track participation numbers. Crucially, agency staff never read chats or see individual matches. Hopeful Hearts provides external statewide safety governance so provider agencies do not carry solitary liability.
+              Agency staff manage rosters, host agency-only groups, and track participation numbers. Crucially, agency staff never read chats or see individual matches. The proposed safety tools allow moderators to review flagged messages.
             </p>
             <div className="pt-2">
               <Link href="/views" className="inline-flex items-center gap-2 text-sm font-semibold text-brand-tealLight hover:underline">
@@ -81,7 +81,7 @@ export const Providers: React.FC = () => {
       {/* Provider CTA */}
       <div className="p-8 rounded-2xl bg-brand-card border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="space-y-1">
-          <h3 className="text-xl font-bold text-white">Enroll Your Agency in the Upcoming Test</h3>
+          <h3 className="text-xl font-bold text-white">Explore the Proposed Volunteer Test</h3>
           <p className="text-sm text-slate-300">Schedule an agency leadership walkthrough with Scott Pralinsky.</p>
         </div>
         <a
